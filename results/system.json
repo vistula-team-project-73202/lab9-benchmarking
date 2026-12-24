@@ -1,0 +1,10 @@
+{
+  "os": "macOS-26.6.2-arm64-arm-64bit-Mach-O",
+  "cpu": "arm",
+  "physical_cores": 8,
+  "logical_cores": 8,
+  "ram_gb": 8.6,
+  "python": "3.14.0",
+  "torch": "2.16.0",
+  "plugged_in": true
+}
